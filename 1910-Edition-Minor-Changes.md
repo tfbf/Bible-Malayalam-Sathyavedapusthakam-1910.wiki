@@ -1,4 +1,4 @@
-The USFM files inside `usfm1910` folder should be exactly same as that of 1910 edition. However, if there is any minor changes included that should be clearly documented here. The three criteria for making changes:
+The USFM files inside `usfm1910` folder should be exactly same as that of 1910 edition. However, if there is any minor change in the text, that should be clearly documented here. These are the three criterias for making changes:
 
 a) It should be a typesetting error in the 1910 print
 
