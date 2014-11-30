@@ -4,3 +4,8 @@
 4. അതുവും (Philippians 3:15) - അതും
 5. കുറിക്കൊൾവിൻ (Philippians 3:17) - ശ്രദ്ധിച്ചുകൊള്ളുവിൻ
 6. ജാത്യാ (2 Peter 2:12) - ജന്മനാ, പ്രകൃത്യാ
+
+## Inconsistent Spelling
+
+1. മക്കെദോന്യ (Eg:- 1 Timothy 1:4) - മക്കെദൊന്യ (Eg:- Philippians 4:15)
+
