@@ -13,7 +13,7 @@ c) Ambiguous sentence without the change
 New : അവനെ യേശുവിന്റെ അടുക്കൽ കൊണ്ടുവന്നു; യേശു അവനെ നോക്കി:
 ```
 
-### James 4:2a - Remove comma
+### James 4:2a - Removed comma
 
 ```
 1910: നിങ്ങൾ മോഹിച്ചിട്ടും, പ്രാപിക്കുന്നില്ല;
