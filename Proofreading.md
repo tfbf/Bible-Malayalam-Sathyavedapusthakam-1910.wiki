@@ -6,12 +6,5 @@ You can see the links to download the PDF files in the first two columns.
 
 One of the goal of this work is to make it 100% conformance with 1910 print. If dot-reph (രേഫം) is used, it should be retained. For example, use ഭാൎയ്യ instead of ഭാര്യ.
 
-However, we are making some minor changes which are documented here:
+However, we are making some minor changes (with the given conditions) which are documented here:
 https://github.com/tfbf/sathyavedapusthakam/wiki/1910-Edition-Minor-Changes
-These are the three criteria for making changes:
-
-a) It should be a typesetting error in the 1910 print
-
-b) The change should be present in the new edition
-
-c) Ambiguous sentence without the change
