@@ -4,7 +4,7 @@ a) It should be a typesetting error in the 1910 print
 
 b) The change should be present in the new edition
 
-c) Ambiguous sentence without the change
+c) The sentence is ambiguous without the change
 
 d) It should be noted in this page
 
