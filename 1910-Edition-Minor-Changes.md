@@ -1,10 +1,12 @@
-The text in the [USFM files] (https://github.com/tfbf/sathyavedapusthakam/tree/master/usfm1910) folder should be exactly same as that of 1910 edition. However, if there is any minor change in the text, that should be clearly documented here. These are the three criterias for making changes:
+The text in the [USFM files] (https://github.com/tfbf/sathyavedapusthakam/tree/master/usfm1910) folder should be exactly same as that of 1910 edition. However, if there is any minor change in the text, that should be clearly documented here. These are the four criteria for making changes:
 
 a) It should be a typesetting error in the 1910 print
 
 b) The change should be present in the new edition
 
 c) Ambiguous sentence without the change
+
+d) It should be noted in this page
 
 ### John 1:42a - Added semicolon
 
