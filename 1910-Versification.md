@@ -2,4 +2,4 @@
 
 ## Missing verses
 
-1. Exodus 7:25 - This content of this verse is part of the next verse in sequence which Exodus 8:1
+1. Exodus 7:25 - The content of this verse is part of the next verse in sequence i.e., Exodus 8:1
