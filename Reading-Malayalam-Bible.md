@@ -11,4 +11,5 @@
 1. Install [Xiphos](http://xiphos.org)
 2. Download [Meera font](http://smc.org.in/downloads/fonts/meera/Meera.ttf). To install, just double-click on the Meera.ttf file.
 3. Edit-Preferences then Fonts->Sizes and Faces and select the Malayalam (ml) from the Font preferences, per language menu and you can select the Meera font and save it and close entire application.
+4. Install Malayalam module from ftp.crosswire.org
 4. Open Xiphos again and you will see Malayalam content (Change language to Malayalam from left navigation).
