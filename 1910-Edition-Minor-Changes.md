@@ -6,7 +6,7 @@ b) The change should be present in the new edition
 
 c) The sentence is ambiguous without the change
 
-d) It should be noted in the [1910 Edition Minor Changes)(1910-Edition-Minor-Changes) wiki page
+d) It should be noted in the [1910 Edition Minor Changes](1910-Edition-Minor-Changes) wiki page
 
 ***
 [USFM files] (https://github.com/tfbf/sathyavedapusthakam/tree/master/usfm1910) എന്ന ഫോൾഡറിലെ ടെക്‌സ്റ്റ് 1910-ലെ വേദപുസ്തകത്തിലേതുപോലെ തന്നെ ആയിരിക്കുന്നുവെന്ന് ഉറപ്പു വരുത്തണം. എന്നാൽ ചില ചെറിയ തിരുത്തുകൾ അനുവദനീയമാണ്, അങ്ങനെ തിരുത്തുകൾ വരുത്തുകയാണെങ്കിൽ എവിടെയൊക്കെയാണ് ആ തിരുത്തുകൾ വരുത്തിയതെന്ന് ഈ പേജിൽ കുറിക്കുക. ഈ തിരുത്തുകൾ താഴെക്കുറിച്ചിരിക്കുന്ന നിബന്ധനകൾക്ക് വിധേയമാണ്.
