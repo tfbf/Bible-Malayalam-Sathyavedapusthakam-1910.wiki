@@ -5,3 +5,5 @@ Welcome to the Sathyavedapusthakam wiki!
 * [1910 Inconsistent Spelling](1910-Inconsistent Spelling)
 * [1910 Edition Minor Changes](1910-Edition-Minor-Changes)
 * [1910 Versification](1910-Versification)
+
+[Reading Malayalam Bible]
