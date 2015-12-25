@@ -16,7 +16,7 @@
 
 # iOS
 
-1. Install PocketSword from App Store
+1. Install [PocketSword](https://itunes.apple.com/us/app/pocketsword/id341046078?mt=8)  from App Store
 2. From More tab -> Downloads -> CrossWire -> Biblical Texts -> Malayalam, Install Mal1910
 3. Tap Bible tab on the bottom
 4. If KJV is shown on title bar (top right), tap on KJV and select Mal1910
