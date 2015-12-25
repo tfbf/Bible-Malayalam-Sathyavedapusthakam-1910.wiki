@@ -13,3 +13,10 @@
 3. Edit-Preferences then Fonts->Sizes and Faces and select the Malayalam (ml) from the Font preferences, per language menu and you can select the Meera font and save it and close entire application.
 4. Install Malayalam module from ftp.crosswire.org
 5. Open Xiphos again and you will see Malayalam content (Change language to Malayalam from left navigation).
+
+# iOS
+
+1. Install PocketSword from App Store
+2. From More tab -> Downloads -> CrossWire -> Biblical Texts -> Malayalam, Install Mal1910
+3. Tap Bible tab on the bottom
+4. If KJV is shown on title bar (top right), tap on KJV and select Mal1910
