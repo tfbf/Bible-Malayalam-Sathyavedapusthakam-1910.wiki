@@ -5,7 +5,7 @@
 3. Select Malayalam language
 4. Select the "Mal1910" and click "OK" (This will download Malayalam bible to And Bible)
 5. Now you can read!
-## Malayalam Bible App by RAB Venture
+## Malayalam Bible App by RAB Ventures
 Install from Play Store (https://play.google.com/store/apps/details?id=org.rabventures.malayalambible.mal). 
 # Windows
 
